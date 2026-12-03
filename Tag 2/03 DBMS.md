@@ -1,73 +1,69 @@
-# 1. Was ist ein DBMS?
+# **DBMS – Zusammenfassung**
+
+## **1. Merkmale eines DBMS**
 
 Ein **DBMS (Datenbankmanagementsystem)** ist eine Software, mit der Daten gespeichert, verwaltet, abgefragt und geschützt werden können.
 
-Beispiele: MySQL, PostgreSQL, Oracle und SQLite.
-
-# 2. Merkmale eines DBMS
-
-Die wichtigsten Funktionen solltest du kennen:
-
 |Merkmal|Erklärung|
 |---|---|
-|Integrierte Datenhaltung|Daten werden zentral und möglichst ohne unnötige Duplikate gespeichert.|
-|Datenbanksprache|SQL ermöglicht das Erstellen, Ändern und Abfragen von Daten.|
-|Katalog|Speichert Informationen über die Datenbankstruktur (Metadaten).|
-|Benutzersichten|Verschiedene Benutzer sehen unterschiedliche Ausschnitte der Daten.|
-|Konsistenzkontrolle|Überprüft, ob die Daten korrekt und gültig sind.|
-|Datenzugriffskontrolle|Schützt Daten vor unberechtigtem Zugriff.|
-|Transaktionen|Fasst mehrere Änderungen zu einer Einheit zusammen.|
-|Mehrbenutzerfähigkeit|Mehrere Benutzer können gleichzeitig auf die Datenbank zugreifen.|
-|Datensicherung|Ermöglicht die Wiederherstellung nach Fehlern oder Abstürzen.|
+|**Integrierte Datenhaltung**|Daten werden zentral und möglichst nur einmal gespeichert. Dadurch werden unnötige Duplikate vermieden.|
+|**Sprache**|Mit SQL können Daten abgefragt, erstellt, geändert und gelöscht sowie Rechte verwaltet werden.|
+|**Katalog**|Enthält Informationen über den Aufbau der Datenbank (Metadaten).|
+|**Benutzersichten**|Verschiedene Benutzer können unterschiedliche Ausschnitte der Datenbank sehen.|
+|**Konsistenzkontrolle**|Überprüft, ob die Daten korrekt und gültig sind.|
+|**Datenzugriffskontrolle**|Schützt die Daten vor unberechtigtem Zugriff.|
+|**Transaktionen**|Mehrere Änderungen werden als eine Einheit ausgeführt. Entweder werden alle erfolgreich übernommen oder keine.|
+|**Mehrbenutzerfähigkeit**|Mehrere Benutzer können gleichzeitig auf die Datenbank zugreifen, ohne sich gegenseitig zu stören.|
+|**Datensicherung**|Ermöglicht die Wiederherstellung der Daten nach Fehlern oder Abstürzen.|
 
-## 3. Die SQL-Befehlsgruppen
+### **SQL-Befehlsgruppen**
 
-|Gruppe|Bedeutung|Beispiel|
-|---|---|---|
-|DQL|Daten abfragen|`SELECT`|
-|DDL|Datenstruktur definieren|`CREATE`|
-|DML|Daten bearbeiten|`INSERT`|
-|DCL|Zugriffsrechte verwalten|`GRANT`|
-|TCL|Transaktionen steuern|`COMMIT`|
-
-**Merktipp:** SQL ist die Sprache, mit der du mit einer relationalen Datenbank kommunizierst.
-
-# 4. Vorteile eines DBMS
-
-- **Standards:** Einheitliche Benennung und Organisation von Daten.
+- **DQL:** Daten abfragen → `SELECT`
     
-- **Effizienter Zugriff:** Daten können schnell gefunden werden.
+- **DDL:** Datenstruktur erstellen/verändern → `CREATE`
     
-- **Kürzere Entwicklungszeit:** Viele Funktionen sind bereits vorhanden.
+- **DML:** Daten bearbeiten → `INSERT`
     
-- **Flexibilität:** Datenbankstrukturen können angepasst werden.
+- **DCL:** Zugriffsrechte verwalten → `GRANT`
     
-- **Hohe Verfügbarkeit:** Mehrere Benutzer können gleichzeitig arbeiten.
-    
-- **Wirtschaftlichkeit:** Zentrale Verwaltung kann Kosten reduzieren.
+- **TCL:** Transaktionen steuern → `COMMIT`
     
 
-# 5. Nachteile eines DBMS
+## **2. Vorteile eines DBMS**
 
-- Hohe Anschaffungskosten.
+- **Nutzung von Standards:** Einheitliche Namen, Formate und Strukturen für Daten.
     
-- Hohe Anforderungen an Hardware.
+- **Effizienter Datenzugriff:** Grosse Datenmengen können schnell gespeichert und abgerufen werden.
     
-- Spezielles Fachpersonal notwendig.
+- **Kürzere Entwicklungszeit:** Viele Funktionen sind bereits vorhanden und müssen nicht selbst programmiert werden.
     
-- Zusätzlicher Aufwand für Sicherheit und Verwaltung.
+- **Hohe Flexibilität:** Die Datenbank kann bei neuen Anforderungen angepasst werden.
     
-- Zentralisierung kann zum Risiko werden, wenn das System ausfällt.
+- **Hohe Verfügbarkeit:** Mehrere Benutzer können gleichzeitig auf die Daten zugreifen.
+    
+- **Wirtschaftlichkeit:** Durch die zentrale Verwaltung können Betriebs- und Verwaltungskosten gesenkt werden.
     
 
-**Wann sind normale Dateien sinnvoll?**
+## **3. Nachteile eines DBMS**
 
-Wenn nur wenige Daten vorhanden sind, keine mehreren Benutzer gleichzeitig zugreifen müssen und die Anwendung sehr einfach ist.
+- Hohe Anschaffungskosten für Hardware und Software.
+    
+- Ein DBMS ist eine allgemeine Software und nicht immer optimal für spezielle Anwendungen.
+    
+- Zusätzliche Kosten für Sicherheit, Synchronisation und Datenkontrolle.
+    
+- Es wird qualifiziertes Fachpersonal benötigt.
+    
+- Durch die zentrale Speicherung entsteht ein Risiko, wenn das System ausfällt.
+    
 
+### **Wann sind normale Dateien sinnvoller?**
 
-
-
-
+- Wenn nur ein Benutzer auf die Daten zugreift.
+    
+- Wenn die Anwendung feste Echtzeitanforderungen hat.
+    
+- Wenn die Daten und die Anwendung einfach sind und sich kaum verändern.
 # 2. DB-Engine-Produkte:
 
 - ### 1. Vergleiche Sie die obige Liste mit der aktuellen DB-Ranking
